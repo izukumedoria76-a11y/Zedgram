@@ -1,0 +1,14 @@
+{
+  "name": "Lumina",
+  "description": "An atmospheric, generative social ecosystem with geometric structural balance and real-time spectral connectivity.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "real-time-chat",
+    "media-upload",
+    "social-auth"
+  ]
+}

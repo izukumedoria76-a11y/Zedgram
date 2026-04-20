@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-brand-start: #8b5cf6; /* violet-500 */
+  --color-brand-end: #d946ef;   /* fuchsia-500 */
+  --color-border-dark: #262626;
+  --color-bg-dark: #000000;
+  --color-surface-dark: #1A1A1A;
+}
+
+@layer base {
+  body {
+    @apply antialiased bg-black text-white;
+    scrollbar-gutter: stable;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .text-brand {
+    @apply bg-gradient-to-tr from-brand-start to-brand-end bg-clip-text text-transparent;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
